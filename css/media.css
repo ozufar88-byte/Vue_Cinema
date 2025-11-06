@@ -1,0 +1,98 @@
+@media (max-width: 1140px) {
+    .header {
+        height: 70vh;
+    }
+    .films__cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .collections__cards {
+        gap: 30px;
+        overflow: auto;
+    }
+    .collections__cards::-webkit-scrollbar {
+        height: 0;
+    }
+    .collections__card {
+        flex-shrink: 0;
+    }
+}
+@media (max-width: 992px) {
+    .nav {
+        padding: 10px 0;
+    }
+    .nav__list {
+        display: none;
+    }
+
+    .nav__menu {
+        width: 50px;
+        height: 40px;
+        background: var(--btn);
+        border-radius: 4px;
+        padding: 0 5px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+    }
+    .nav__line {
+        width: 40px;
+        height: 2px;
+        background: white;
+        position: absolute;
+        transition: 500ms;
+    }
+    .nav__line:nth-of-type(2) {
+        transform: translateY(-10px);
+        width: 20px;
+        
+    }
+    .nav__line:nth-of-type(3) {
+        transform: translateY(10px);
+        width: 30px;
+        
+    }
+
+    .nav__menu:hover .nav__line:nth-of-type(2) {
+        transform: rotate(45deg);
+        width: 40px;
+        background: red;
+    }
+    .nav__menu:hover .nav__line:nth-of-type(3) {
+        transform: translateY(0) rotate(315deg);
+        width: 40px;
+        transition-delay: .3s;
+        background: red;
+    }
+    .nav__menu:hover .nav__line:nth-of-type(1) {
+        transform: translateX(150%);
+    }
+
+    .series__grid {
+        grid-template-rows: repeat(5, 1fr);
+    }
+    .series__item:nth-of-type(1) {
+        grid-column: 4 span;
+        grid-row: 2 span;
+    }
+    .series__item:nth-of-type(2) {
+        grid-column: 4 span;
+        grid-row: 1 span;
+    }
+    .series__item:nth-of-type(2) .series__banner {
+        object-position: 0 33%;
+    }
+    .series__item:nth-of-type(3), 
+    .series__item:nth-of-type(4), 
+    .series__item:nth-of-type(5),
+    .series__item:nth-of-type(6) {
+        grid-column: 2 span;
+    }
+}
+
+
+
+
+
+
